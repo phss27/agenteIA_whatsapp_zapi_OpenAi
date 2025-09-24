@@ -1,0 +1,60 @@
+[
+  {
+    "headers": {
+      "host": "futeb.app.n8n.cloud",
+      "user-agent": "Mozilla/5.0 (iPad; CPU OS 13_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/111.0 Mobile/15E148 Safari/605.1.15",
+      "content-length": "775",
+      "accept-encoding": "gzip, br",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "{{IP_PLACEHOLDER}}",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "BR",
+      "cf-ray": "{{RAY_ID}}",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "origin": "https://api.z-api.io",
+      "server": "Z-API",
+      "x-forwarded-for": "{{IP_PLACEHOLDER}}, {{IP_PLACEHOLDER}}",
+      "x-forwarded-host": "{{SEU_HOST_N8N}}",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "{{SERVER_PLACEHOLDER}}",
+      "x-is-trusted": "yes",
+      "x-real-ip": "{{IP_PLACEHOLDER}}",
+      "z-api-token": "{{SEU_TOKEN_ZAPI}}"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "isStatusReply": false,
+      "chatLid": "{{CHAT_LID}}",
+      "connectedPhone": "{{NUMERO_WHATSAPP_CONECTADO}}",
+      "waitingMessage": false,
+      "isEdit": false,
+      "isGroup": false,
+      "isNewsletter": false,
+      "instanceId": "{{INSTANCE_ID}}",
+      "messageId": "{{MESSAGE_ID}}",
+      "phone": "{{NUMERO_REMETENTE}}",
+      "fromMe": false,
+      "momment": 1758730448000,
+      "status": "RECEIVED",
+      "chatName": "{{NOME_CONTATO}}",
+      "senderPhoto": null,
+      "senderName": "{{NOME_REMETENTE}}",
+      "photo": "{{URL_FOTO}}",
+      "broadcast": false,
+      "participantLid": null,
+      "messageExpirationSeconds": 0,
+      "forwarded": false,
+      "type": "ReceivedCallback",
+      "fromApi": false,
+      "text": {
+        "message": "Oi"
+      }
+    },
+    "webhookUrl": "{{URL_WEBHOOK_N8N}}",
+    "executionMode": "production"
+  }
+]
